@@ -1570,6 +1570,16 @@
   font-size: 0.8rem;
 }
 
+.footer-credit a {
+  color: var(--gold-bright);
+  font-weight: 700;
+  transition: color 0.2s ease;
+}
+
+.footer-credit a:hover {
+  color: #fff;
+}
+
 .back-to-top {
   display: inline-flex;
   align-items: center;

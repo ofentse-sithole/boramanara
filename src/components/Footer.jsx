@@ -75,6 +75,16 @@ export default function Footer() {
 
       <div className="container footer-bottom">
         <p>© {currentYear} Boramanara. Built for the long haul.</p>
+        <p className="footer-credit">
+          Developed by{' '}
+          <a
+            href="https://www.erencedevelopers.co.za"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Erence Developers
+          </a>
+        </p>
         <button
           type="button"
           className="back-to-top"
